@@ -1,4 +1,4 @@
-# portifolio
+# Portfolio
 
 ## About Me
 I am passionate about software engineering, computer science, and artificial intelligence, with a particular interest in designing scalable, reliable, and maintainable software systems.

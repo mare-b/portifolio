@@ -1,0 +1,15 @@
+[submodule "productdetails"]
+	path = productdetails
+	url = https://github.com/Mmamare/productdetails.git
+[submodule "userdetails"]
+	path = userdetails
+	url = https://github.com/Mmamare/userdetails.git
+[submodule "service_registry"]
+	path = service_registry
+	url = https://github.com/Mmamare/service_registry.git
+[submodule "gateway_service"]
+	path = gateway_service
+	url = https://github.com/Mmamare/gateway_service.git
+[submodule "address_service"]
+	path = address_service
+	url = https://github.com/Mmamare/address_service.git
